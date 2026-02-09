@@ -1,0 +1,46 @@
+Fonctionnnalites:
+-Login
+-Liste objets
+-Echange
+
+Conception:
+DB: mysql
+
+create table User(
+    id int primary key auto_increment,
+    nom varchar(50),
+    login varchar(50), ##username OR mail
+    password varchar(100)
+);
+
+create table Objet(
+    id int primary key auto_increment,
+    id_categorie int,
+    id_proprietaire int,
+    nom varchar(50),
+    description varchar(250)
+);
+
+create table Categorie(
+    id int primary key auto_increment,
+    nom varchar(50)
+);
+
+create table Requete(
+    id int primary key auto_increment,
+    id_user_a int,
+    id_objet_a int,
+    id_user_b int,
+    id_objet_b int
+);
+
+-BackOffice
+    -login avec input login , password
+        if admin -> login admin with other functionnalities
+        gestion categorie : crud categorie ?
+
+-Frontoffice
+    -login avec input ...
+    -page inscription
+    
+
